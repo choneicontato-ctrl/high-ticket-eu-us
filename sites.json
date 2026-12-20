@@ -268,5 +268,81 @@
         "summary": "Édition française de SlimSana proposant un complément quotidien en capsules pour la gestion du poids, destiné au marché francophone européen."
       }
     ]
+  },
+  {
+    "slug": "guida-italia-eu",
+    "name": "Guida Pratica Italia",
+    "lang": "it-IT",
+    "ga4Id": "G-7LH784QQ0X",
+    "tagline": "Guide pratiche indipendenti in italiano per famiglia, animali, fitness, formazione e strumenti digitali.",
+    "color": "#0284c7",
+    "products": [
+      {
+        "id": "715429",
+        "slug": "il-mio-primo-alfabeto-app-pdf",
+        "name": "Il Mio Primo Alfabeto – App + Libro PDF (3–7 Anni)",
+        "category": "Educazione Bambini",
+        "format": "App Android + Libro PDF",
+        "audience": "Genitori e bambini 3–7 anni",
+        "promolink": "https://alfabetobanbino.netlify.app/#aff=EduardoRodrigues",
+        "image": "https://www.digistore24-app.com/pb/img/merchant_4856566/image/product/LR4YN0OR.jpg",
+        "summary": "Kit educativo digitale per bambini dai 3 ai 7 anni composto da un'app Android e da un libro da colorare in PDF per imparare l'alfabeto italiano giocando."
+      },
+      {
+        "id": "766529",
+        "slug": "il-pastore-tedesco-guida-81-pagine",
+        "name": "Il Pastore Tedesco: Guida pratica di 81 pagine",
+        "category": "Animali & Pet",
+        "format": "eBook PDF 81 pagine",
+        "audience": "Proprietari di Pastore Tedesco",
+        "promolink": "https://www.checkout-ds24.com/redir/766529/EduardoRodrigues/",
+        "image": "https://www.digistore24-app.com/pb/img/merchant_5232742/image/product/K3CQHKB8.jpg",
+        "summary": "eBook pratico di 81 pagine dedicato al Pastore Tedesco, con indicazioni su educazione, cura quotidiana, alimentazione, salute e comportamento."
+      },
+      {
+        "id": "747832",
+        "slug": "esercizi-in-casa-o-in-palestra",
+        "name": "Esercizi in Casa o in Palestra (Gym Evolution)",
+        "category": "Fitness & Benessere",
+        "format": "App fitness multilingua",
+        "audience": "Principianti e avanzati",
+        "promolink": "https://www.checkout-ds24.com/redir/747832/EduardoRodrigues/",
+        "image": "https://www.digistore24-app.com/webinc/images/defaults/product_thumb.png",
+        "summary": "App fitness Gym Evolution con allenamenti per principianti e avanzati, dimostrazioni video, piani nutrizionali con IA e sfide da 7, 14 e 30 giorni."
+      },
+      {
+        "id": "779557",
+        "slug": "smartwebchat-chatbot-ia",
+        "name": "Smartwebchat – Chatbot IA per Siti Aziendali",
+        "category": "Strumenti Digitali",
+        "format": "Software SaaS IA",
+        "audience": "Piccole imprese e siti web",
+        "promolink": "https://www.checkout-ds24.com/redir/779557/EduardoRodrigues/",
+        "image": "https://www.digistore24-app.com/pb/img/merchant_5676043/image/product/N3YRI54S.png",
+        "summary": "Assistente clienti IA per siti aziendali che risponde alle domande dei visitatori in base ai contenuti del sito e raccoglie richieste di contatto."
+      },
+      {
+        "id": "288552",
+        "slug": "coachy-aree-membri-corsi-online",
+        "name": "COACHY: Aree membri per corsi online",
+        "category": "Formazione Online",
+        "format": "Piattaforma in abbonamento",
+        "audience": "Coach e formatori",
+        "promolink": "https://www.digistore24.com/redir/288552/EduardoRodrigues/",
+        "image": "https://www.digistore24-app.com/webinc/images/defaults/product_thumb.png",
+        "summary": "Piattaforma in abbonamento per coach, formatori ed esperti per creare corsi online, aree membri e community senza configurazioni complesse."
+      },
+      {
+        "id": "784235",
+        "slug": "ecommerce-da-zero-con-ai",
+        "name": "Ecommerce da zero con l'AI – Corso in Italiano",
+        "category": "Formazione Online",
+        "format": "Corso online",
+        "audience": "Principianti e-commerce",
+        "promolink": "https://www.checkout-ds24.com/redir/784235/EduardoRodrigues/",
+        "image": "https://www.digistore24-app.com/pb/img/merchant_6032481/image/product/30PWWTL5.png",
+        "summary": "Corso online in italiano su come avviare un ecommerce da zero utilizzando l'intelligenza artificiale per scelta del prodotto, negozio e prime vendite."
+      }
+    ]
   }
 ]
