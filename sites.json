@@ -1,0 +1,272 @@
+[
+  {
+    "slug": "cuisine-maison-fr",
+    "name": "Cuisine & Maison Pratique",
+    "lang": "fr-FR",
+    "ga4Id": "G-7LH784QQ0X",
+    "tagline": "Guides pratiques pour la cuisine, les animaux, la musique et le quotidien en France, Belgique et Suisse.",
+    "color": "#b45309",
+    "products": [
+      {
+        "id": "740283",
+        "slug": "air-fryer-facile-100-recettes",
+        "name": "Air Fryer Facile | 100 Recettes Pratiques",
+        "category": "Cuisine",
+        "format": "E-book PDF + 5 bonus",
+        "audience": "Foyers & débutants Air Fryer",
+        "promolink": "https://apps.agenciaunoclick.com/easy-fryer/landing-digistore24?lang=fr#aff=EduardoRodrigues",
+        "image": "https://www.digistore24-app.com/pb/img/merchant_5933887/image/product/Q3CRURGC.png",
+        "summary": "E-book PDF en français comprenant 100 recettes pratiques pour air fryer réparties en six catégories, accompagné de cinq bonus PDF."
+      },
+      {
+        "id": "766984",
+        "slug": "berger-allemand-compagnon-vie",
+        "name": "Le Berger Allemand : un compagnon pour la vie",
+        "category": "Animaux",
+        "format": "E-book PDF",
+        "audience": "Propriétaires de Berger Allemand",
+        "promolink": "https://tomwinkler.shop/fr/#aff=EduardoRodrigues",
+        "image": "https://www.digistore24-app.com/pb/img/merchant_5232742/image/product/HO7LG2OE.jpg",
+        "summary": "E-book en français dédié au Berger Allemand pour mieux comprendre son caractère, ses besoins quotidiens et sa relation avec sa famille."
+      },
+      {
+        "id": "585829",
+        "slug": "solfege-piano-facile-couleurs",
+        "name": "Le solfège pour piano facile avec les couleurs",
+        "category": "Loisirs & Musique",
+        "format": "Cours illustré",
+        "audience": "Grands débutants au piano",
+        "promolink": "https://musicouleurs.fr/pv/piano-solfege.html#aff=EduardoRodrigues",
+        "image": "https://www.digistore24-app.com/pb/img/merchant_4140081/image/product/6M2JMIC7.jpg",
+        "summary": "Cours illustré destiné aux grands débutants pour apprendre à lire les notes et les rythmes au piano grâce à un système visuel par couleurs."
+      },
+      {
+        "id": "627027",
+        "slug": "pack-grossesse-zen",
+        "name": "Pack de Grossesse Zen",
+        "category": "Famille & Bien-être",
+        "format": "Pack numérique complet",
+        "audience": "Futures mamans francophones",
+        "promolink": "https://www.checkout-ds24.com/redir/627027/EduardoRodrigues/",
+        "image": "https://www.digistore24-app.com/pb/img/merchant_4009721/image/product/5OPWRUBX.jpg",
+        "summary": "Pack numérique complet conçu pour accompagner les futures mamans semaine après semaine avec des conseils pratiques sur le bien-être, l'alimentation et l'organisation."
+      }
+    ]
+  },
+  {
+    "slug": "langues-ia-fr",
+    "name": "Langues & Outils Numériques",
+    "lang": "fr-FR",
+    "ga4Id": "G-7LH784QQ0X",
+    "tagline": "Guides de conversation multilingues et manuels pratiques d'intelligence artificielle en français.",
+    "color": "#1d4ed8",
+    "products": [
+      {
+        "id": "724906",
+        "slug": "guide-anglais-deluxe",
+        "name": "Guide Anglais Deluxe (46 Chapitres)",
+        "category": "Langues",
+        "format": "Guide numérique 46 chapitres",
+        "audience": "Voyageurs & professionnels",
+        "promolink": "https://www.checkout-ds24.com/redir/724906/EduardoRodrigues/",
+        "image": "https://www.digistore24-app.com/pb/img/merchant_5689889/image/product/2NZXZEMZ.png",
+        "summary": "Guide de conversation en 46 chapitres pour apprendre l'anglais avec des phrases prêtes à l'emploi pour le voyage, le travail et le quotidien."
+      },
+      {
+        "id": "724903",
+        "slug": "guide-allemand-deluxe",
+        "name": "Guide Allemand Deluxe (46 Chapitres)",
+        "category": "Langues",
+        "format": "Guide numérique 46 chapitres",
+        "audience": "Voyageurs & frontaliers DACH",
+        "promolink": "https://www.checkout-ds24.com/redir/724903/EduardoRodrigues/",
+        "image": "https://www.digistore24-app.com/pb/img/merchant_5689889/image/product/LX15M6O8.png",
+        "summary": "Guide de conversation en 46 chapitres pour acquérir l'allemand pratique au voyage, au travail et au quotidien avec prononciation simplifiée."
+      },
+      {
+        "id": "724970",
+        "slug": "guide-espagnol-deluxe",
+        "name": "Guide Espagnol Deluxe (46 Chapitres)",
+        "category": "Langues",
+        "format": "Guide numérique 46 chapitres",
+        "audience": "Voyageurs & expatriés",
+        "promolink": "https://www.checkout-ds24.com/redir/724970/EduardoRodrigues/",
+        "image": "https://www.digistore24-app.com/pb/img/merchant_5689889/image/product/TYA9W1VK.png",
+        "summary": "Guide de conversation en 46 chapitres offrant phrases prêtes à l'emploi, vocabulaire ciblé et dialogues d'entraînement en espagnol."
+      },
+      {
+        "id": "720081",
+        "slug": "comprendre-intelligence-artificielle",
+        "name": "Comprendre l'Intelligence Artificielle",
+        "category": "IA & Tech",
+        "format": "Guide pratique",
+        "audience": "Débutants & actifs",
+        "promolink": "https://www.checkout-ds24.com/redir/720081/EduardoRodrigues/",
+        "image": "https://www.digistore24-app.com/pb/img/merchant_5689889/image/product/1TZHQE1K.png",
+        "summary": "Guide d'introduction à l'intelligence artificielle destiné à la vie quotidienne et professionnelle, expliqué sans jargon technique."
+      },
+      {
+        "id": "725475",
+        "slug": "claude-code-pour-tous-235-prompts",
+        "name": "Claude Code pour tous : guide + 235 prompts",
+        "category": "IA & Tech",
+        "format": "E-book PDF 22 chapitres + 235 prompts",
+        "audience": "Créateurs web & indépendants",
+        "promolink": "https://jeadigital.netlify.app/#aff=EduardoRodrigues",
+        "image": "https://www.digistore24-app.com/pb/img/merchant_5850868/image/product/7ZBQBSWC.png",
+        "summary": "E-book PDF de 22 chapitres et plus de 235 prompts prêts à l'emploi expliquant étape par étape comment créer et mettre en ligne un site web."
+      }
+    ]
+  },
+  {
+    "slug": "equilibre-zen-fr",
+    "name": "Équilibre & Sérénité Guide",
+    "lang": "fr-FR",
+    "ga4Id": "G-7LH784QQ0X",
+    "tagline": "Ressources pratiques pour gérer le stress, le burnout, l'anxiété et la vie de couple.",
+    "color": "#0f766e",
+    "products": [
+      {
+        "id": "721036",
+        "slug": "le-burnout-professionnel",
+        "name": "Le Burnout Professionnel (40 Chapitres)",
+        "category": "Gestion du Stress",
+        "format": "Guide pratique 40 chapitres",
+        "audience": "Salariés & indépendants",
+        "promolink": "https://www.checkout-ds24.com/redir/721036/EduardoRodrigues/",
+        "image": "https://www.digistore24-app.com/pb/img/merchant_5689889/image/product/9B9CY50E.png",
+        "summary": "Guide pratique de 40 chapitres consacré à la prévention et à la récupération face à l'épuisement professionnel, avec exercices concrets."
+      },
+      {
+        "id": "721483",
+        "slug": "calme-a-travers-anxiete",
+        "name": "Calme à Travers — Gestion de l'Anxiété",
+        "category": "Sérénité",
+        "format": "Guide pratique 40 chapitres",
+        "audience": "Adultes sujets au stress",
+        "promolink": "https://www.checkout-ds24.com/redir/721483/EduardoRodrigues/",
+        "image": "https://www.digistore24-app.com/pb/img/merchant_5689889/image/product/MABC47JN.png",
+        "summary": "Guide de 40 chapitres axé sur la gestion de l'anxiété et des attaques de panique grâce à des techniques de respiration et exercices pratiques."
+      },
+      {
+        "id": "721476",
+        "slug": "comprendre-pas-juger-tdah",
+        "name": "Comprendre, Pas Juger (TDAH Adulte)",
+        "category": "Organisation",
+        "format": "Guide pratique +40 chapitres",
+        "audience": "Adultes TDAH",
+        "promolink": "https://www.checkout-ds24.com/redir/721476/EduardoRodrigues/",
+        "image": "https://www.digistore24-app.com/pb/img/merchant_5689889/image/product/D6U0L29S.png",
+        "summary": "Guide pratique de plus de 40 chapitres consacré au TDAH chez l'adulte, présentant des stratégies d'organisation quotidienne."
+      },
+      {
+        "id": "720072",
+        "slug": "sauvez-votre-couple-30-jours",
+        "name": "Sauvez votre Couple en 30 Jours",
+        "category": "Couple & Famille",
+        "format": "E-book 29 chapitres",
+        "audience": "Couples",
+        "promolink": "https://www.checkout-ds24.com/redir/720072/EduardoRodrigues/",
+        "image": "https://www.digistore24-app.com/pb/img/merchant_5689889/image/product/6LWAA8P2.png",
+        "summary": "E-book de 29 chapitres proposant un plan étape par étape, des exercices concrets et des pages de journal pour renforcer la proximité dans le couple."
+      },
+      {
+        "id": "723566",
+        "slug": "aidants-familiaux-guide",
+        "name": "Aidants Familiaux — Préserver son Équilibre",
+        "category": "Couple & Famille",
+        "format": "Guide pratique",
+        "audience": "Aidants familiaux",
+        "promolink": "https://www.checkout-ds24.com/redir/723566/EduardoRodrigues/",
+        "image": "https://www.digistore24-app.com/pb/img/merchant_5689889/image/product/CT76GKW4.png",
+        "summary": "Guide pratique destiné aux aidants familiaux proposant des stratégies concrètes pour accompagner un proche tout en préservant son équilibre."
+      }
+    ]
+  },
+  {
+    "slug": "productivite-budget-fr",
+    "name": "Productivité & Budget Malin",
+    "lang": "fr-FR",
+    "ga4Id": "G-7LH784QQ0X",
+    "tagline": "Méthodes d'organisation, gestion du temps et maîtrise du budget personnel en Europe francophone.",
+    "color": "#4338ca",
+    "products": [
+      {
+        "id": "720588",
+        "slug": "sortir-de-la-roue-du-hamster",
+        "name": "Sortir de la Roue du Hamster",
+        "category": "Équilibre & Temps",
+        "format": "Guide pratique 5 stratégies",
+        "audience": "Actifs débordés",
+        "promolink": "https://www.checkout-ds24.com/redir/720588/EduardoRodrigues/",
+        "image": "https://www.digistore24-app.com/pb/img/merchant_5689889/image/product/G3GKGJ1W.png",
+        "summary": "Guide pratique présentant 5 stratégies étape par étape et des exercices concrets pour mieux équilibrer travail, dépenses et énergie personnelle."
+      },
+      {
+        "id": "725315",
+        "slug": "productivite-pour-procrastinateurs",
+        "name": "La Productivité pour les Procrastinateurs",
+        "category": "Productivité",
+        "format": "E-book PDF numérique",
+        "audience": "Étudiants & indépendants",
+        "promolink": "https://la-productivite-pour-les-procrastinateurs.systeme.io/ds24#aff=EduardoRodrigues",
+        "image": "https://www.digistore24-app.com/pb/img/merchant_4009721/image/product/F5JINAWG.jpg",
+        "summary": "Guide pratique au format PDF numérique regroupant des méthodes simples de gestion du temps et d'organisation pour passer à l'action."
+      },
+      {
+        "id": "722818",
+        "slug": "reprendre-controle-budget-niveau-1",
+        "name": "NIVEAU I - Reprendre le contrôle de ton budget",
+        "category": "Budget Personnel",
+        "format": "E-book + outils pratiques",
+        "audience": "Particuliers & ménages",
+        "promolink": "https://www.checkout-ds24.com/redir/722818/EduardoRodrigues/",
+        "image": "https://www.digistore24-app.com/pb/img/merchant_5839085/image/product/R4G15M9N.jpg",
+        "summary": "E-book de finances personnelles et outils pratiques pour analyser sa situation financière, suivre revenus et dépenses et planifier son épargne."
+      }
+    ]
+  },
+  {
+    "slug": "vitalite-europe-fr",
+    "name": "Vitalité Europe Guide",
+    "lang": "fr-FR",
+    "ga4Id": "G-7LH784QQ0X",
+    "tagline": "Comparatifs indépendants de compléments bien-être pour le marché francophone européen.",
+    "color": "#15803d",
+    "products": [
+      {
+        "id": "434104",
+        "slug": "primal-flow-fr-revue",
+        "name": "Primal Flow (Version Française)",
+        "category": "Bien-être Masculin",
+        "format": "Complément alimentaire",
+        "audience": "Hommes 40+ (Europe FR)",
+        "promolink": "https://www.digistore24.com/redir/434104/EduardoRodrigues/",
+        "image": "https://www.digistore24-app.com/pb/img/merchant_653209/image/product/6TAZHAV8.png",
+        "summary": "Complément alimentaire en version française dédié au bien-être masculin et à la santé de la prostate."
+      },
+      {
+        "id": "460462",
+        "slug": "glucotrust-fr-revue",
+        "name": "GlucoTrust FR",
+        "category": "Équilibre Métabolique",
+        "format": "Complément alimentaire",
+        "audience": "Adultes francophones",
+        "promolink": "https://glucotrustfr.co/decouverte/#aff=EduardoRodrigues",
+        "image": "https://www.digistore24-app.com/pb/img/merchant_653209/image/product/DT6ESFFM.png",
+        "summary": "Complément alimentaire formulé pour le marché francophone visant à soutenir une glycémie équilibrée et la gestion du poids."
+      },
+      {
+        "id": "720983",
+        "slug": "slimsana-europe-fr-revue",
+        "name": "SlimSana (Europe Francophone)",
+        "category": "Gestion du Poids",
+        "format": "Capsules quotidiennes",
+        "audience": "Adultes Europe FR",
+        "promolink": "https://myslimsana.com/fr/slimsana-pdp-fe#aff=EduardoRodrigues",
+        "image": "https://www.digistore24-app.com/pb/img/merchant_5718407/image/product/ZWY4EQBK.png",
+        "summary": "Édition française de SlimSana proposant un complément quotidien en capsules pour la gestion du poids, destiné au marché francophone européen."
+      }
+    ]
+  }
+]
