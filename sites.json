@@ -604,5 +604,265 @@
         "summary": "Digital fitness e-book covering stretching, strength, and flexibility exercises for longevity."
       }
     ]
+  },
+  {
+    "slug": "hogar-gadgets-es",
+    "name": "Hogar & Gadgets España",
+    "lang": "es-ES",
+    "ga4Id": "G-7LH784QQ0X",
+    "tagline": "Guías prácticas de hogar, ahorro eléctrico, cuidado personal y gadgets en España (Pago contra reembolso).",
+    "color": "#dc2626",
+    "products": [
+      {
+        "id": "17045",
+        "slug": "electricity-saving-box-es",
+        "name": "Electricity Saving Box (España)",
+        "category": "Hogar & Energía",
+        "format": "Dispositivo doméstico (COD)",
+        "audience": "Hogares en España",
+        "promolink": "https://uh58846938uh.axdsz.pro/?target=-7EBNQCgQAAAevXgMDlUIABQEBEREKEQkKEQ1CEQ0SAAF_YWRjb21ibwEx",
+        "image": "https://my.adcombo.com/offer_preview/goods_11/product_1.png",
+        "summary": "Dispositivo enchufable para el hogar en España disponible con envío nacional y pago contra reembolso."
+      },
+      {
+        "id": "17959",
+        "slug": "pest-reject-es",
+        "name": "Pest Reject (España)",
+        "category": "Hogar & Protección",
+        "format": "Repelente electrónico (COD)",
+        "audience": "Viviendas y terrazas",
+        "promolink": "https://uh58846938uh.axdsz.pro/?target=-7EBNQCgQAAAevXgMDJ0YABQEBEREKEQkKEQ1CEQ0SAAF_YWRjb21ibwEx",
+        "image": "https://my.adcombo.com/offer_preview/17959/Pest_Reject.png",
+        "summary": "Dispositivo doméstico para el control de insectos y plagas en interiores sin químicos."
+      },
+      {
+        "id": "17963",
+        "slug": "magic-light-es",
+        "name": "Magic Light (España)",
+        "category": "Iluminación Hogar",
+        "format": "Accesorio de iluminación (COD)",
+        "audience": "Hogar y exteriores",
+        "promolink": "https://uh58846938uh.axdsz.pro/?target=-7EBNQCgQAAAevXgMDK0YABQEBEREKEQkKEQ1CEQ0SAAF_YWRjb21ibwEx",
+        "image": "https://my.adcombo.com/offer_preview/17963/Magic_Light.png",
+        "summary": "Solución de iluminación práctica para estancias y zonas del hogar con entrega rápida en España."
+      },
+      {
+        "id": "17964",
+        "slug": "spot-cleaner-es",
+        "name": "Spot Cleaner (España)",
+        "category": "Cuidado Facial",
+        "format": "Dispositivo facial (COD)",
+        "audience": "Rutina facial diaria",
+        "promolink": "https://uh58846938uh.uewhbgfvds.cc/?target=-7EBNQCgQAAAevXgMDLEYABQEBEREKEQkKEQ1CEQ0SAAF_YWRjb21ibwEx",
+        "image": "https://my.adcombo.com/offer_preview/17964/Spot_Cleaner.jpg",
+        "summary": "Limpiador facial portátil para la rutina diaria de cuidado de la piel en casa."
+      },
+      {
+        "id": "17961",
+        "slug": "ems-trainer-es",
+        "name": "EMS Trainer (España)",
+        "category": "Deporte & Fitness",
+        "format": "Electroestimulador (COD)",
+        "audience": "Entrenamiento en casa",
+        "promolink": "https://uh58846938uh.axdsz.pro/?target=-7EBNQCgQAAAevXgMDKUYABQEBEREKEQkKEQ1CEQ0SAAF_YWRjb21ibwEx",
+        "image": "https://my.adcombo.com/offer_preview/17961/EMS_Trainer.png",
+        "summary": "Accesorio deportivo de electroestimulación muscular para complementar sesiones de ejercicio en casa."
+      },
+      {
+        "id": "18423",
+        "slug": "ear-wax-remover-es",
+        "name": "LED Ear Wax Remover (España)",
+        "category": "Cuidado Personal",
+        "format": "Limpiador con luz LED (COD)",
+        "audience": "Uso doméstico",
+        "promolink": "https://uh58846938uh.uewhbgfvds.cc/?target=-7EBNQCgQAAAevXgMD90cABQEBEREKEQkKEQ1CEQ0SAAF_YWRjb21ibwEx",
+        "image": "https://my.adcombo.com/offer_preview/18423/LED_Ear_Wax_Remover.jpg",
+        "summary": "Herramienta doméstica de higiene auditiva con iluminación LED integrada."
+      }
+    ]
+  },
+  {
+    "slug": "wellness-dach-ad",
+    "name": "Wellness & Komfort DACH",
+    "lang": "de-DE",
+    "ga4Id": "G-7LH784QQ0X",
+    "tagline": "Produktübersichten für Beauty, Komfort und Alltag in Deutschland und Österreich (Nachnahme).",
+    "color": "#059669",
+    "products": [
+      {
+        "id": "11722",
+        "slug": "energy-beauty-bar-de-at",
+        "name": "Energy Beauty Bar (DE / AT)",
+        "category": "Beauty & Pflege",
+        "format": "Kosmetikgerät (COD)",
+        "audience": "Deutschland & Österreich",
+        "promolink": "https://uh58846938uh.uewhbgfvds.cc/?target=-7EBNQCgQAAAevXgMDyi0ABQEBEREKEQkKEQ1CEQ0SAAF_YWRjb21ibwEx",
+        "image": "https://my.adcombo.com/offer_preview/11722/Energy_Beauty_Bar.jpg",
+        "summary": "Handliches Kosmetikgerät für die tägliche Gesichtspflege-Routine zu Hause (DE/AT)."
+      },
+      {
+        "id": "11692",
+        "slug": "waist-trainer-de-at",
+        "name": "Waist Trainer (DE / AT)",
+        "category": "Fitness & Figur",
+        "format": "Fitness-Accessoire (COD)",
+        "audience": "Deutschland & Österreich",
+        "promolink": "https://uh58846938uh.uewhbgfvds.cc/?target=-7EBNQCgQAAAevXgMDrC0ABQEBEREKEQkKEQ1CEQ0SAAF_YWRjb21ibwEx",
+        "image": "https://my.adcombo.com/offer_preview/11692/Waist_Trainer.jpg",
+        "summary": "Figurformendes Fitness-Accessoire für Training und Alltag in Deutschland und Österreich."
+      },
+      {
+        "id": "11736",
+        "slug": "flybra-de-at",
+        "name": "FlyBra (DE / AT)",
+        "category": "Mode & Komfort",
+        "format": "Tragekomfort-Accessoire (COD)",
+        "audience": "Deutschland & Österreich",
+        "promolink": "https://uh58846938uh.axdsz.pro/?target=-7EBNQCgQAAAevXgMD2C0ABQEBEREKEQkKEQ1CEQ0SAAF_YWRjb21ibwEx",
+        "image": "https://my.adcombo.com/offer_preview/11736/Fly_Bra.jpg",
+        "summary": "Trägerloses Komfort-Accessoire für rückenfreie Kleidung und besondere Anlässe."
+      },
+      {
+        "id": "31177",
+        "slug": "motion-mat-de-at",
+        "name": "Motion Mat (DE / AT)",
+        "category": "Entspannung",
+        "format": "Komfortmatte (COD)",
+        "audience": "Zuhause & Büro",
+        "promolink": "https://uh58846938uh.uewhbgfvds.cc/?target=-7EBNQCgQAAAevXgMDyXkABQEBEREKEQkKEQ1CEQ0SAAF_YWRjb21ibwEx",
+        "image": "https://my.adcombo.com/offer_preview/31177/E12A7892.jpg",
+        "summary": "Praktische Matte für Entspannung und tägliche Bewegungspausen in Deutschland und Österreich."
+      },
+      {
+        "id": "33950",
+        "slug": "aerflow-de-at",
+        "name": "Aerflow (DE / AT)",
+        "category": "Alltag & Komfort",
+        "format": "Alltagsprodukt (COD)",
+        "audience": "Deutschland & Österreich",
+        "promolink": "https://uh58846938uh.axdsz.pro/?target=-7EBNQCgQAAAevXgMDnoQABQEBEREKEQkKEQ1CEQ0SAAF_YWRjb21ibwEx",
+        "image": "https://my.adcombo.com/offer_preview/33950/Front_Side.png",
+        "summary": "Kompaktes Produkt für den täglichen Komfort zu Hause und unterwegs."
+      },
+      {
+        "id": "15971",
+        "slug": "money-amulet-de-at",
+        "name": "Glücks-Amulett (DE / AT)",
+        "category": "Accessoires",
+        "format": "Geschenk-Accessoire (COD)",
+        "audience": "Deutschland & Österreich",
+        "promolink": "https://uh58846938uh.axdsz.pro/?target=-7EBNQCgQAAAevXgMDYz4ABQEBEREKEQkKEQ1CEQ0SAAF_YWRjb21ibwEx",
+        "image": "https://my.adcombo.com/offer_preview/15971/BD9DE1C8418593B45774B57F251CDFB3D001034C9082F7AB0Fpimgpsh_fullsize_distr.jpg",
+        "summary": "Dekoratives Anhänger-Accessoire mit Versand innerhalb Deutschlands und Österreichs."
+      }
+    ]
+  },
+  {
+    "slug": "sante-suisse-fr",
+    "name": "Santé & Confort Europe FR",
+    "lang": "fr-FR",
+    "ga4Id": "G-7LH784QQ0X",
+    "tagline": "Comparatifs de soins quotidiens et confort pour la France, la Suisse et la Belgique.",
+    "color": "#0284c7",
+    "products": [
+      {
+        "id": "33946",
+        "slug": "rhinofix-fr",
+        "name": "Rhinofix (France)",
+        "category": "Confort Quotidien",
+        "format": "Accessoire (COD)",
+        "audience": "France",
+        "promolink": "https://uh58846938uh.uewhbgfvds.cc/?target=-7EBNQCgQAAAevXgMDmoQABQEBEREKEQkKEQ1CEQ0SAAF_YWRjb21ibwEx",
+        "image": "https://my.adcombo.com/offer_preview/33946/Font_Side.png",
+        "summary": "Accessoire pratique disponible en France avec livraison rapide."
+      },
+      {
+        "id": "3450",
+        "slug": "valgus-2-in-1-fr",
+        "name": "Valgus 2 in 1 (France)",
+        "category": "Confort des Pieds",
+        "format": "Correcteur souple (COD)",
+        "audience": "France",
+        "promolink": "https://uh58846938uh.axdsz.pro/?target=-7EBNQCgQAAAevXgMDeg0ABQEBEREKEQkKEQ1CEQ0SAAF_YWRjb21ibwEx",
+        "image": "https://my.adcombo.com/offer_preview/3450/59ad0134e3.jpg",
+        "summary": "Accessoire de confort pour les pieds destiné à un usage quotidien."
+      },
+      {
+        "id": "35968",
+        "slug": "foot-trooper-ch",
+        "name": "Foot Trooper (Suisse)",
+        "category": "Soin des Pieds",
+        "format": "Spray quotidien (CPS)",
+        "audience": "Suisse (CH)",
+        "promolink": "https://uh58846938uh.uewhbgfvds.cc/?target=-7EBNQCgQAAAevXgMDgIwABQEBEREKEQkKEQ1CEQ0SAAF_YWRjb21ibwEx&al=93534",
+        "image": "https://my.adcombo.com/offer_preview/35968/BoxSticker.png",
+        "summary": "Soin quotidien des pieds disponible pour les résidents en Suisse."
+      },
+      {
+        "id": "35969",
+        "slug": "veniselle-ch",
+        "name": "Veniselle (Suisse)",
+        "category": "Bien-être Jambes",
+        "format": "Crème de soin (CPS)",
+        "audience": "Suisse (CH)",
+        "promolink": "https://uh58846938uh.axdsz.pro/?target=-7EBNQCgQAAAevXgMDgYwABQEBEREKEQkKEQ1CEQ0SAAF_YWRjb21ibwEx&al=93498",
+        "image": "https://my.adcombo.com/offer_preview/35969/ad733fb9-fd7c-496c-8c9e-950e2bad48fd.jpg",
+        "summary": "Crème de confort pour les jambes distribuée en Suisse."
+      },
+      {
+        "id": "38246",
+        "slug": "yenki-derm-be",
+        "name": "Yenki Derm (Belgique)",
+        "category": "Soin de la Peau",
+        "format": "Crème apaisante (CPS)",
+        "audience": "Belgique (BE)",
+        "promolink": "https://uh58846938uh.uewhbgfvds.cc/?target=-7EBNQCgQAAAevXgMDZpUABQEBEREKEQkKEQ1CEQ0SAAF_YWRjb21ibwEx",
+        "image": "https://my.adcombo.com/offer_preview/38246/YD1.png",
+        "summary": "Soin cutané hydratant disponible en Belgique."
+      }
+    ]
+  },
+  {
+    "slug": "europa-benessere-ad",
+    "name": "Europa Benessere & Cura",
+    "lang": "it-IT",
+    "ga4Id": "G-7LH784QQ0X",
+    "tagline": "Guide informative su prodotti di benessere quotidiano in Italia, Romania e Polonia.",
+    "color": "#7c3aed",
+    "products": [
+      {
+        "id": 36749,
+        "slug": "fortuflex-it",
+        "name": "Fortuflex (Italia)",
+        "category": "Benessere Articolare",
+        "format": "Crema quotidiana (COD)",
+        "audience": "Italia (IT)",
+        "promolink": "https://uh58846938uh.uewhbgfvds.cc/?target=-7EBNQCgQAAAevXgMDjY8ABQEBEREKEQkKEQ1CEQ0SAAF_YWRjb21ibwEx",
+        "image": "https://my.adcombo.com/offer_preview/36749/fortuflex.png",
+        "summary": "Crema per il comfort articolare quotidiano disponibile in Italia con pagamento alla consegna."
+      },
+      {
+        "id": 28198,
+        "slug": "matcha-slim-ro",
+        "name": "Matcha Slim (Romania)",
+        "category": "Nutrizione & Benessere",
+        "format": "Bevanda solubile (COD)",
+        "audience": "Romania (RO)",
+        "promolink": "https://uh58846938uh.axdsz.pro/?target=-7EBNQCgQAAAevXgMDJm4ABQEBEREKEQkKEQ1CEQ0SAAF_YWRjb21ibwEx",
+        "image": "https://my.adcombo.com/offer_preview/28198/image_2020-07-31_17-30-11.jpg",
+        "summary": "Preparato solubile al tè matcha disponibile in Romania con consegna rapida."
+      },
+      {
+        "id": 38732,
+        "slug": "proctowell-pl",
+        "name": "Proctowell (Polonia)",
+        "category": "Cura Quotidiana",
+        "format": "Crema lenitiva (COD)",
+        "audience": "Polonia (PL)",
+        "promolink": "https://uh58846938uh.axdsz.pro/?target=-7EBNQCgQAAAevXgMDTJcABQEBEREKEQkKEQ1CEQ0SAAF_YWRjb21ibwEx",
+        "image": "https://my.adcombo.com/offer_preview/38732/proctowell.png",
+        "summary": "Prodotto per il comfort quotidiano disponibile in Polonia con pagamento alla consegna."
+      }
+    ]
   }
 ]
