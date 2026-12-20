@@ -344,5 +344,265 @@
         "summary": "Corso online in italiano su come avviare un ecommerce da zero utilizzando l'intelligenza artificiale per scelta del prodotto, negozio e prime vendite."
       }
     ]
+  },
+  {
+    "slug": "hund-kueche-de",
+    "name": "Hund & Küche Praxis (DACH)",
+    "lang": "de-DE",
+    "ga4Id": "G-7LH784QQ0X",
+    "tagline": "Unabhängige Ratgeber für Hundetraining, Low-Carb-Küche und vegane Ernährung in Deutschland, Österreich und der Schweiz.",
+    "color": "#15803d",
+    "products": [
+      {
+        "id": "388540",
+        "slug": "hundefuehrerschein-basic",
+        "name": "Hundeführerschein Basic",
+        "category": "Hundetraining",
+        "format": "Onlinekurs (100+ Lektionen)",
+        "audience": "Hundehalter & Einsteiger",
+        "promolink": "https://perrocc.coachy.net/lp/hundewissen-kompakt/?aff=AFFILIATE#aff=EduardoRodrigues",
+        "image": "https://www.digistore24-app.com/pb/img/merchant_569724/image/product/LB1HYTYP.png",
+        "summary": "Onlinekurs mit 11 Themengebieten und über 100 Lektionen zu den Grundlagen der Hundehaltung und zur Vorbereitung auf den Hundeführerschein."
+      },
+      {
+        "id": "447671",
+        "slug": "hundeschule-mit-hunden-sprechen",
+        "name": "Hundeschule — Mit Hunden sprechen",
+        "category": "Hundetraining",
+        "format": "Online-Hundetrainingskurs",
+        "audience": "Hundebesitzer",
+        "promolink": "https://www.digistore24.com/redir/447671/EduardoRodrigues/",
+        "image": "https://www.digistore24-app.com/pb/img/merchant_1587853/image/product/ODXJP7HY.jpg",
+        "summary": "Online-Hundetrainingskurs auf Basis der Studien von Gudrun Feltmann zur Kommunikation mit dem Hund über Körpersprache und Stimme."
+      },
+      {
+        "id": "566575",
+        "slug": "hundegruppen-im-gleichgewicht",
+        "name": "Hundegruppen im Gleichgewicht",
+        "category": "Hundetraining",
+        "format": "Online-Seminar",
+        "audience": "Mehrhundehalter",
+        "promolink": "https://www.digistore24.com/redir/566575/EduardoRodrigues/",
+        "image": "https://www.digistore24-app.com/pb/img/merchant_3143160/image/product/11Z8IGH8.jpg",
+        "summary": "Online-Seminar für Hundehalter zum Verstehen und erfolgreichen Managen der Dynamik in Hundegruppen."
+      },
+      {
+        "id": "415828",
+        "slug": "die-66-besten-low-carb-rezepte",
+        "name": "Die 66 besten Low Carb Rezepte",
+        "category": "Küche & Ernährung",
+        "format": "Digitales Rezeptbuch",
+        "audience": "Low-Carb-Einsteiger",
+        "promolink": "https://www.digistore24.com/redir/415828/EduardoRodrigues/",
+        "image": "https://www.digistore24-app.com/pb/img/merchant_165719/image/product/9TC52GT2.png",
+        "summary": "Digitales Rezeptbuch mit 66 Low-Carb-Rezepten für eine kohlenhydratreduzierte Ernährung."
+      },
+      {
+        "id": "339809",
+        "slug": "createrawvision-rohkost-bereich",
+        "name": "CreateRawVision (Rohkost-Mitgliederbereich)",
+        "category": "Küche & Ernährung",
+        "format": "Mitgliederbereich (1.500+ Rezepte)",
+        "audience": "Rohkost- & Vegan-Interessierte",
+        "promolink": "https://www.digistore24.com/redir/339809/EduardoRodrigues/",
+        "image": "https://www.digistore24-app.com/pb/img/merchant_114987/image/product/5RBMRN4J.png",
+        "summary": "Mitgliederbereich für vegane Rohkost-Ernährung mit über 1.500 Rezepten, 50 Tutorials und einem Einsteigerkurs."
+      },
+      {
+        "id": "56501",
+        "slug": "vegan-kickstarter-ebook",
+        "name": "Vegan Kickstarter E-Book",
+        "category": "Küche & Ernährung",
+        "format": "40-seitiges E-Book",
+        "audience": "Vegan-Einsteiger",
+        "promolink": "https://www.digistore24.com/redir/56501/EduardoRodrigues/",
+        "image": "https://www.digistore24-app.com/pb/img/merchant_2819/image/product/5FTXTG7M.jpg",
+        "summary": "40-seitiges interaktives E-Book mit einer Auswahl aus 20 veganen Rezepten abgestimmt auf individuelle Fitness- und Ernährungsziele."
+      }
+    ]
+  },
+  {
+    "slug": "fitness-balance-de",
+    "name": "Fitness & Balance DACH",
+    "lang": "de-DE",
+    "ga4Id": "G-7LH784QQ0X",
+    "tagline": "Ratgeber für Pilates, Erste Hilfe, Hautgesundheit und persönliche Entwicklung im DACH-Raum.",
+    "color": "#0f766e",
+    "products": [
+      {
+        "id": "23599",
+        "slug": "pilates-and-friends-abo",
+        "name": "Pilates&Friends — Online Pilates Paket",
+        "category": "Fitness",
+        "format": "Online-Mitgliedschaft (1.300+ Videos)",
+        "audience": "Pilates-Einsteiger & Fortgeschrittene",
+        "promolink": "https://pilatesandfriends.com/abo#aff=EduardoRodrigues",
+        "image": "https://www.digistore24-app.com/pb/img/merchant_5143/image/product/NZN9VAYB.png",
+        "summary": "Online-Pilates-Mitgliedschaft ohne Vertragsbindung mit Zugriff auf über 1.300 Übungsvideos in verschiedenen Schwierigkeitsstufen."
+      },
+      {
+        "id": "276717",
+        "slug": "erste-hilfe-kurs-online",
+        "name": "Erste-Hilfe-Kurs Online inkl. Zertifikat",
+        "category": "Gesundheit",
+        "format": "Online-Kurs + PDF-Bescheinigung",
+        "audience": "Führerschein & Betriebe",
+        "promolink": "https://erste-hilfe-kurs-online.de/#aff=EduardoRodrigues",
+        "image": "https://www.digistore24-app.com/pb/img/merchant_179425/image/product/DEK4AZZC.png",
+        "summary": "Theoretischer Online-Erste-Hilfe-Kurs zur Vorbereitung auf die praktische Prüfung inklusive personalisierter PDF-Teilnahmebescheinigung."
+      },
+      {
+        "id": "164663",
+        "slug": "endlich-frei-von-akne-6-schritte",
+        "name": "Endlich frei von Akne — 6-Schritte-System",
+        "category": "Hautpflege",
+        "format": "Online-Programm + Checklisten",
+        "audience": "Betroffene mit Hautproblemen",
+        "promolink": "https://lp.drlaemmerhirt.com/produkt-dein-system#aff=EduardoRodrigues",
+        "image": "https://www.digistore24-app.com/pb/img/merchant_117925/image/product/FAQM84NC.png",
+        "summary": "Ganzheitliches 6-Schritte-Online-Programm nach Dr. med. Julia Lämmerhirt zu Ernährung, Darmgesundheit, Stressregulation und Hautpflege."
+      },
+      {
+        "id": "484846",
+        "slug": "mission-goodlife-buch",
+        "name": "Mission: Goodlife (Sachbuch)",
+        "category": "Persönlichkeit",
+        "format": "Gedrucktes Sachbuch (300+ Seiten)",
+        "audience": "Leser & Weiterentwicklung",
+        "promolink": "https://missiongoodlife.de/buchgeschenk-7500/#aff=EduardoRodrigues",
+        "image": "https://www.digistore24-app.com/pb/img/merchant_3206/image/product/Q0LW29VB.png",
+        "summary": "Gedrucktes Sachbuch mit über 300 Seiten und 10 praxiserprobten Strategien für persönliche Weiterentwicklung."
+      },
+      {
+        "id": "536891",
+        "slug": "verbindungsstaerke-buch-crashkurs",
+        "name": "Beziehungen stärken — Buch & 10-Tage-Kurs",
+        "category": "Persönlichkeit",
+        "format": "Softcover-Buch + Community",
+        "audience": "Erwachsene im DACH-Raum",
+        "promolink": "https://erschaffedichneu.com/feinsamkeit#aff=EduardoRodrigues",
+        "image": "https://www.digistore24-app.com/pb/img/merchant_217333/image/product/HVAZ8591.png",
+        "summary": "100-seitiges gedrucktes Softcover-Buch über den Aufbau bedeutungsvoller Verbindungen inklusive Community-Zugang und 10-Tage-Crashkurs."
+      },
+      {
+        "id": "574211",
+        "slug": "sven-gabor-janszky-membership",
+        "name": "Future Me Community (Sven Gabor Janszky)",
+        "category": "Persönlichkeit",
+        "format": "Mitgliedschaft & Live-Calls",
+        "audience": "Zukunftsorientierte Berufstätige",
+        "promolink": "https://www.digistore24.com/redir/574211/EduardoRodrigues/",
+        "image": "https://www.digistore24-app.com/pb/img/merchant_750228/image/product/6H6M62U4.png",
+        "summary": "Mitgliedschaft in der Future Me Community mit wöchentlichen Impulsen, Onlinekursen, Entwicklungsplänen und monatlichen Live-Calls."
+      }
+    ]
+  },
+  {
+    "slug": "musik-sprachen-de",
+    "name": "Musik, Tanz & Sprachen (DE)",
+    "lang": "de-DE",
+    "ga4Id": "G-7LH784QQ0X",
+    "tagline": "Online-Kurse für Paartanz, Cajon-Rhythmus und Schwedisch lernen im deutschsprachigen Raum.",
+    "color": "#7c3aed",
+    "products": [
+      {
+        "id": "536805",
+        "slug": "social-dancing-academy",
+        "name": "Social Dancing Academy (3.000+ Lektionen)",
+        "category": "Tanz",
+        "format": "On-Demand Tanzplattform",
+        "audience": "Paare & Solo-Tänzer",
+        "promolink": "https://socialdancingacademy.com/preise/#aff=EduardoRodrigues",
+        "image": "https://www.digistore24-app.com/pb/img/merchant_59955/image/product/U4HNCWYG.png",
+        "summary": "Online-Tanzplattform im DACH-Raum mit über 3.000 On-Demand-Lektionen für Paare und Solo-Tänzer in Stilen wie Ballroom, Discofox und Salsa."
+      },
+      {
+        "id": "278845",
+        "slug": "cajon-online-kurs-krendl",
+        "name": "CAJON ONLINE-KURS — Die Krendl Technik",
+        "category": "Musik",
+        "format": "Online-Musikkurs (160+ Videos)",
+        "audience": "Musik-Einsteiger & Percussion",
+        "promolink": "https://www.digistore24.com/redir/278845/EduardoRodrigues/",
+        "image": "https://www.digistore24-app.com/pb/img/merchant_205861/image/product/F2XCAKTJ.jpg",
+        "summary": "Online-Musikkurs von Martin Krendl mit über 160 Videos zum Erlernen des Cajons und zur Verbesserung des Rhythmusgefühls."
+      },
+      {
+        "id": "539191",
+        "slug": "alfred-schwedischkurs",
+        "name": "Alfred — Schwedischkurs mit Geschichte",
+        "category": "Sprachen",
+        "format": "Onlinekurs + 100 Hörübungen",
+        "audience": "Schwedisch-Anfänger",
+        "promolink": "https://kurse.skapago.eu/lp/alfred-schwedischkurs-fur-anfanger#aff=EduardoRodrigues",
+        "image": "https://www.digistore24-app.com/pb/img/merchant_423581/image/product/XUD6JILV.png",
+        "summary": "Schwedisch-Onlinekurs, der Wortschatz und Grammatik über eine fortlaufende Geschichte, Video-Erklärungen und 100 Hör- und Sprechübungen vermittelt."
+      }
+    ]
+  },
+  {
+    "slug": "uk-wellness-guide",
+    "name": "UK Wellness & Outdoor Guide",
+    "lang": "en-GB",
+    "ga4Id": "G-7LH784QQ0X",
+    "tagline": "Independent UK guides on foraging, high-protein cooking, nutrition, and everyday fitness (GBP).",
+    "color": "#1d4ed8",
+    "products": [
+      {
+        "id": "725802",
+        "slug": "uk-foraging-for-beginners",
+        "name": "UK Foraging For Beginners",
+        "category": "Nature & Outdoors",
+        "format": "Digital E-Book",
+        "audience": "UK Outdoor Beginners",
+        "promolink": "https://www.checkout-ds24.com/redir/725802/EduardoRodrigues/",
+        "image": "https://www.digistore24-app.com/pb/img/merchant_5705470/image/product/AQ4XQ2BU.png",
+        "summary": "UK-specific beginner's e-book manual covering seasonal wild food identification, foraging, and outdoor self-sufficiency."
+      },
+      {
+        "id": "734663",
+        "slug": "top-10-high-protein-meals",
+        "name": "Top 10 High Protein Meals (E-Book)",
+        "category": "Cooking & Fitness",
+        "format": "Digital E-Book",
+        "audience": "Fitness & Everyday Cooks",
+        "promolink": "https://www.checkout-ds24.com/redir/734663/EduardoRodrigues/",
+        "image": "https://www.digistore24-app.com/pb/img/merchant_5527372/image/product/H0VEH9AC.png",
+        "summary": "Practical high-protein meal e-book created in collaboration with Myprotein for everyday cooking, muscle building, and fitness."
+      },
+      {
+        "id": "452961",
+        "slug": "77-quick-easy-keto-recipes",
+        "name": "77 Quick & Easy Keto Recipes",
+        "category": "Cooking & Nutrition",
+        "format": "Digital Cookbook",
+        "audience": "Low-Carb & Keto Readers",
+        "promolink": "https://www.digistore24.com/redir/452961/EduardoRodrigues/",
+        "image": "https://www.digistore24-app.com/pb/img/merchant_165719/image/product/3PBS5KLG.png",
+        "summary": "Digital cookbook featuring 77 quick and easy ketogenic recipes with optional meal plan resources."
+      },
+      {
+        "id": "557828",
+        "slug": "encyclopedia-of-power-foods",
+        "name": "The Encyclopedia of Power Foods",
+        "category": "Nutrition",
+        "format": "Digital Nutrition Guide",
+        "audience": "Healthy Eating Readers",
+        "promolink": "https://wsl.365dailyhealth.com/landing-sale-page1713272576177#aff=EduardoRodrigues",
+        "image": "https://www.digistore24-app.com/pb/img/merchant_1724965/image/product/GP8USY48.png",
+        "summary": "Digital nutrition guide focused on power foods and daily healthy eating habits."
+      },
+      {
+        "id": "635593",
+        "slug": "stretch-and-strengthen",
+        "name": "Stretch and Strengthen",
+        "category": "Fitness & Mobility",
+        "format": "Digital Fitness E-Book",
+        "audience": "UK & Commonwealth Readers",
+        "promolink": "https://www.checkout-ds24.com/redir/635593/EduardoRodrigues/",
+        "image": "https://www.digistore24-app.com/pb/img/merchant_4830506/image/product/J4IT3D2M.png",
+        "summary": "Digital fitness e-book covering stretching, strength, and flexibility exercises for longevity."
+      }
+    ]
   }
 ]
