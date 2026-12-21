@@ -56,6 +56,8 @@ table{width:100%;border-collapse:collapse;font-size:.92rem}th,td{padding:10px 12
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
   <meta name="google-site-verification" content="${GSC_META}"><meta name="msvalidate.01" content="${BING_META}"><meta name="p:domain_verify" content="${PINTEREST_META}">
   <link rel="canonical" href="${siteUrl}${canon}">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="shortcut icon" href="/favicon.svg">
   <link rel="stylesheet" href="/styles.css">
   <script type="speculationrules">{"prefetch":[{"where":{"href_matches":"/*"},"eagerness":"moderate"}]}</script>
   ${extra}
@@ -124,6 +126,7 @@ table{width:100%;border-collapse:collapse;font-size:.92rem}th,td{padding:10px 12
 
   fs.writeFileSync(path.join(outDir, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${siteUrl}${u}</loc><lastmod>${today}</lastmod></url>`).join('\n')}\n</urlset>\n`);
   fs.writeFileSync(path.join(outDir, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${siteUrl}/sitemap.xml\n`);
+{ const _nc=[['#39FF14','#00F5FF'],['#00F5FF','#FF10F0'],['#FF10F0','#FFE600'],['#FFE600','#39FF14'],['#FF5E00','#FFE600'],['#00FF9D','#00F5FF']][Math.abs(site.slug.length)%6]; const _lb=((site.name||'EU').replace(/[^A-Za-z]/g,'').slice(0,2).toUpperCase()||'EU'); fs.writeFileSync(path.join(outDir,'favicon.svg'), `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="${_nc[0]}"/><stop offset="100%" stop-color="${_nc[1]}"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="#09090B"/><rect x="3" y="3" width="58" height="58" rx="11" fill="none" stroke="url(#g)" stroke-width="4"/><text x="32" y="42" text-anchor="middle" font-family="Arial,sans-serif" font-weight="900" font-size="28" fill="url(#g)">${_lb}</text></svg>\n`); }
   fs.writeFileSync(path.join(outDir, `${INDEXNOW_KEY}.txt`), `${INDEXNOW_KEY}\n`);
   fs.writeFileSync(path.join(outDir, 'ads.txt'), `google.com, ${ADSENSE_ID.replace(/^ca-/, '')}, DIRECT, f08c47fec0942fa0\n`);
   fs.writeFileSync(path.join(outDir, 'rss.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>${esc(site.name)}</title><link>${siteUrl}/</link><description>${esc(site.tagline)}</description><language>fr</language></channel></rss>\n`);
