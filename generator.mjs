@@ -80,7 +80,7 @@ table{width:100%;border-collapse:collapse;font-size:.92rem}th,td{padding:10px 12
 
   const homeHtml = `
     <section class="hero">
-      <h1 style="margin:0 0 8px;">${esc(site.name)} — Comparatifs &amp; Guides (2026)</h1>
+      <h1 style="margin:0 0 8px;">${esc(site.name)} — Comparatifs &amp; Guides (${new Date().getFullYear()})</h1>
       <p style="margin:0;color:#e2e8f0;max-width:65ch;">${esc(site.tagline)}</p>
     </section>
     <section class="card">
@@ -98,7 +98,7 @@ table{width:100%;border-collapse:collapse;font-size:.92rem}th,td{padding:10px 12
     <section class="card" id="articles"><h2 style="margin-top:0;">Articles Pratiques</h2><ul>${articles.map((a) => `<li><a href="/${a.slug}">${esc(a.title)}</a> <small>(${esc(a.publishedAt)})</small></li>`).join('')}</ul></section>
   `;
 
-  fs.writeFileSync(path.join(outDir, 'index.html'), layout(`${site.name} — Guides & Comparatifs (2026)`, site.tagline, '/', homeHtml));
+  fs.writeFileSync(path.join(outDir, 'index.html'), layout(`${site.name} — Guides & Comparatifs (${new Date().getFullYear()})`, site.tagline, '/', homeHtml));
 
   const urls = ['/', '/about', '/privacy', '/contact'];
   for (const p of site.products) {
