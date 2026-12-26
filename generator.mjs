@@ -72,13 +72,12 @@ table{width:100%;border-collapse:collapse;font-size:.92rem}th,td{padding:10px 12
   </div></header>
   <main class="container">${(() => {
     const sp = path.join(process.cwd(), 'calendario-sazonal.json');
-    if (!fs.existsSync(sp) || !site.products?.length) return '';
+    if (!fs.existsSync(sp)) return '';
     const list = JSON.parse(fs.readFileSync(sp, 'utf8').replace(/^\uFEFF/, ''));
     const md = new Date().toISOString().slice(5, 10);
     const ev = list.find((x) => x.start <= x.end ? (md >= x.start && md <= x.end) : (md >= x.start || md <= x.end));
-    if (!ev) return '';
-    const p0 = site.products[0];
-    return `<div style="margin:14px 0 8px;padding:12px 16px;border-radius:8px;background:var(--p);color:#fff;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;"><div><strong style="font-size:.76rem;letter-spacing:.04em;color:#fde047;">📅 ${esc(ev.badge)}</strong><div style="font-weight:800;font-size:.95rem;margin-top:2px;">${esc(p0.name)}</div></div><a class="btn btn-acc" href="${esc(p0.promolink)}" rel="nofollow sponsored noopener" target="_blank" style="white-space:nowrap;">${esc(ev.cta)} &rarr;</a></div>`;
+    if (!ev || !Array.isArray(ev.products) || !ev.products.length) return '';
+    return `<section style="margin:14px 0 10px;padding:14px 16px;border-radius:8px;background:var(--p);color:#fff;"><strong style="font-size:.76rem;letter-spacing:.04em;color:#fde047;">📅 ${esc(ev.badge)}</strong><div class="grid" style="margin-top:10px;">${ev.products.map((p) => `<article class="prod-card"><img class="prod-img" src="${esc(p.foto)}" alt="${esc(p.titulo)}" loading="lazy"><div class="prod-body"><small style="color:var(--p);font-weight:700;">${esc(p.categoria)}</small><h3 style="margin:0;font-size:.95rem;">${esc(p.titulo)}</h3><a class="btn btn-acc" style="margin-top:auto;" href="${esc(p.link)}" rel="nofollow sponsored noopener" target="_blank">${esc(ev.cta || 'View Offer')} &rarr;</a></div></article>`).join('')}</div></section>`;
   })()}${body}</main>
   <footer class="ftr"><div class="container">
     <strong>${esc(site.name)}</strong> — ${esc(site.tagline)}<br>
