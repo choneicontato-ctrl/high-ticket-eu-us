@@ -70,7 +70,16 @@ table{width:100%;border-collapse:collapse;font-size:.92rem}th,td{padding:10px 12
     <a class="brand" href="/">${esc(site.name)}</a>
     <nav class="nav"><a href="/">Accueil</a><a href="/#catalogue">Guides (${site.products.length})</a><a href="/#articles">Articles</a><a href="/about">À propos</a></nav>
   </div></header>
-  <main class="container">${body}</main>
+  <main class="container">${(() => {
+    const sp = path.join(process.cwd(), 'calendario-sazonal.json');
+    if (!fs.existsSync(sp) || !site.products?.length) return '';
+    const list = JSON.parse(fs.readFileSync(sp, 'utf8').replace(/^\uFEFF/, ''));
+    const md = new Date().toISOString().slice(5, 10);
+    const ev = list.find((x) => x.start <= x.end ? (md >= x.start && md <= x.end) : (md >= x.start || md <= x.end));
+    if (!ev) return '';
+    const p0 = site.products[0];
+    return `<div style="margin:14px 0 8px;padding:12px 16px;border-radius:8px;background:var(--p);color:#fff;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;"><div><strong style="font-size:.76rem;letter-spacing:.04em;color:#fde047;">📅 ${esc(ev.badge)}</strong><div style="font-weight:800;font-size:.95rem;margin-top:2px;">${esc(p0.name)}</div></div><a class="btn btn-acc" href="${esc(p0.promolink)}" rel="nofollow sponsored noopener" target="_blank" style="white-space:nowrap;">${esc(ev.cta)} &rarr;</a></div>`;
+  })()}${body}</main>
   <footer class="ftr"><div class="container">
     <strong>${esc(site.name)}</strong> — ${esc(site.tagline)}<br>
     <small>Transparence : liens affiliés Digistore24 sans coût supplémentaire. <a href="/about" style="color:#fbbf24;">À propos</a> · <a href="/privacy" style="color:#fbbf24;">Confidentialité</a> · <a href="/contact" style="color:#fbbf24;">Contact</a></small>

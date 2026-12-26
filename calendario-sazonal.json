@@ -1,0 +1,8 @@
+[
+  { "id": "new-year-winter", "start": "12-26", "end": "01-31", "badge": "NEW YEAR & WINTER SELECTION", "cta": "Check Official Offer" },
+  { "id": "valentines-day", "start": "02-01", "end": "02-15", "badge": "VALENTINE'S SPECIAL", "cta": "View Featured Offer" },
+  { "id": "spring-edition", "start": "03-01", "end": "03-20", "badge": "SPRING EDITION", "cta": "Check Official Offer" },
+  { "id": "summer-selection", "start": "06-15", "end": "07-31", "badge": "SUMMER SELECTION", "cta": "View Featured Offer" },
+  { "id": "black-friday", "start": "11-01", "end": "11-30", "badge": "BLACK FRIDAY SELECTION", "cta": "Check Official Offer" },
+  { "id": "holiday-gifts", "start": "12-01", "end": "12-25", "badge": "HOLIDAY GIFT GUIDE", "cta": "View Featured Offer" }
+]
