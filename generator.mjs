@@ -104,6 +104,15 @@ table{width:100%;border-collapse:collapse;font-size:.92rem}th,td{padding:10px 12
       </div>
     </section>
     <section class="card" id="articles"><h2 style="margin-top:0;">Articles Pratiques</h2><ul>${articles.map((a) => `<li><a href="/${a.slug}">${esc(a.title)}</a> <small>(${esc(a.publishedAt)})</small></li>`).join('')}</ul></section>
+    <section class="card">
+      <h2 style="margin-top:0;">Méthodologie Éditoriale &amp; Critères de Sélection (${new Date().getFullYear()})</h2>
+      <p>${esc(site.name)} analyse des programmes numériques, guides pratiques et solutions bien-être ou maison disponibles en Europe. Chaque fiche résume le format, le public visé et les points essentiels à vérifier avant commande sur le site officiel du vendeur.</p>
+      <ul>
+        <li><strong>Transparence totale :</strong> aucun prix fixe ni note inventée ; les conditions, devises (EUR/GBP) et disponibilités régionales sont consultées directement chez l'éditeur officiel.</li>
+        <li><strong>Vérification avant achat :</strong> contrôlez la langue de livraison ou d'accès, les modalités d'assistance client et la politique de garantie affichées sur la page officielle.</li>
+        <li><strong>Indépendance :</strong> liens affiliés signalés clairement sans coût supplémentaire pour le lecteur.</li>
+      </ul>
+    </section>
   `;
 
   fs.writeFileSync(path.join(outDir, 'index.html'), layout(`${site.name} — Guides & Comparatifs (${new Date().getFullYear()})`, site.tagline, '/', homeHtml));
